@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container py-4">
+
+    <!-- Hero -->
+
+    <div class="text-center mb-5">
+
+        <img src="{{ url_for('static', filename='images/logo/byh-logo.png') }}"
+             width="70"
+             class="mb-2">
+
+        <h2 class="fw-bold">
+            Find Your Next Movie Experience
+        </h2>
+
+        <p class="text-secondary">
+            Movies • Theaters • Bookings
+        </p>
+
+        <div class="search-box mt-4">
+            <input type="text"
+                   class="form-control"
+                   placeholder="Search movies or theaters...">
+        </div>
+
+    </div>
+
+    <!-- Trending Movies -->
+
+    <h4 class="section-title">
+        🔥 Trending Movies
+    </h4>
+
+    <div class="row g-3">
+
+        <div class="col-lg-2 col-md-4 col-6">
+            <div class="card movie-card">
+                <img src="https://picsum.photos/300/450?1" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6>Kalki 2898 AD</h6>
+                    <small>⭐ 8.5</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4 col-6">
+            <div class="card movie-card">
+                <img src="https://picsum.photos/300/450?2" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6>Pushpa 2</h6>
+                    <small>⭐ 8.7</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4 col-6">
+            <div class="card movie-card">
+                <img src="https://picsum.photos/300/450?3" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6>Salaar</h6>
+                    <small>⭐ 8.4</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4 col-6">
+            <div class="card movie-card">
+                <img src="https://picsum.photos/300/450?4" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6>Leo</h6>
+                    <small>⭐ 8.1</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4 col-6">
+            <div class="card movie-card">
+                <img src="https://picsum.photos/300/450?5" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6>Devara</h6>
+                    <small>⭐ 8.6</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4 col-6">
+            <div class="card movie-card">
+                <img src="https://picsum.photos/300/450?6" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6>KGF 2</h6>
+                    <small>⭐ 8.8</small>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Popular Theaters -->
+
+    <div class="mt-5">
+
+        <h4 class="section-title">
+            🎭 Popular Theaters
+        </h4>
+
+        <span class="theater-chip">PVR Cinemas</span>
+        <span class="theater-chip">INOX</span>
+        <span class="theater-chip">Cinepolis</span>
+        <span class="theater-chip">Asian Cinemas</span>
+        <span class="theater-chip">AMB Cinemas</span>
+
+    </div>
+
+</div>
+
+{% endblock %}
